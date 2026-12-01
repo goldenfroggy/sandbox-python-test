@@ -1,0 +1,13 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: engine-v0.1
+_src_path: https://github.com/goldenfroggy/AI-guard.git
+enable_ci: true
+engine_series: '0.1'
+engine_source: git+https://github.com/goldenfroggy/AI-guard
+harnesses:
+- antigravity
+- claude
+package_name: sandbox_python_test
+project_name: sandbox-python-test
+stacks:
+- python

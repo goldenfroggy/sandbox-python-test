@@ -1,0 +1,11 @@
+[importlinter]
+root_package = sandbox_python_test
+
+[importlinter:contract:core-isolation]
+name = Core must not import infra or ui
+type = forbidden
+source_modules =
+    sandbox_python_test.core
+forbidden_modules =
+    sandbox_python_test.infra
+    sandbox_python_test.ui
